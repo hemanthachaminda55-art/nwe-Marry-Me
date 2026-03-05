@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel Mangala Sevaya - මුල් පිටුව</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS කොටස - වෙබ් අඩවියේ පෙනුම */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('banner.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 15px; }
+        p { font-size: 1.2rem; margin-bottom: 30px; }
+
+        .button-box { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .whatsapp-btn { background-color: #25D366; color: white; border: 2px solid #25D366; }
+        .whatsapp-btn:hover { background-color: transparent; border-color: white; color: white; }
+
+        .browse-btn { background-color: #d63384; color: white; border: 2px solid #d63384; }
+        .browse-btn:hover { background-color: transparent; border-color: white; color: white; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero-section">
+        <h1>Find Your Perfect Life Partner</h1>
+        <p>ශ්‍රී ලංකාවේ විශ්වසනීයම මංගල සේවාව - Excel Mangala Sevaya</p>
+        
+        <div class="button-box">
+            <a href="https://wa.me/9478274199" class="btn whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp - 078 274 199
+            </a>
+            
+            <a href="#" class="btn browse-btn">
+                <i class="fa fa-search"></i> මංගල යෝජනා සොයන්න
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
